@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@profil_kreatif</title>
+    <!-- PWA & Mobile Meta (Generated) -->
+    <meta name="theme-color" content="#ffffff">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="@profil_kreatif">
+    <link rel="icon" type="image/png" href="https://dl.dropboxusercontent.com/scl/fi/vt0ilzwp95y64bnsiotvb/ai-avatar-cth.png?rlkey=vo6kxlefiukq0e5visl1f8uey&st=hsff6ad6&dl=0">
+    <link rel="apple-touch-icon" href="https://dl.dropboxusercontent.com/scl/fi/vt0ilzwp95y64bnsiotvb/ai-avatar-cth.png?rlkey=vo6kxlefiukq0e5visl1f8uey&st=hsff6ad6&dl=0">
+    <link rel="manifest" href='data:application/manifest+json,{"name":"@profil_kreatif","short_name":"@profil_krea","start_url":".","display":"standalone","background_color":"#ffffff","theme_color":"#3b82f6","icons":[{"src":"https://dl.dropboxusercontent.com/scl/fi/vt0ilzwp95y64bnsiotvb/ai-avatar-cth.png?rlkey=vo6kxlefiukq0e5visl1f8uey&st=hsff6ad6&dl=0","sizes":"192x192","type":"image/png"},{"src":"https://dl.dropboxusercontent.com/scl/fi/vt0ilzwp95y64bnsiotvb/ai-avatar-cth.png?rlkey=vo6kxlefiukq0e5visl1f8uey&st=hsff6ad6&dl=0","sizes":"512x512","type":"image/png"}]}'>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background: #020617; color: #111827; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; }
+        .device-wrapper { width: 100%; max-width: 500px; height: 90vh; max-height: 900px; background: linear-gradient(145deg, #ffffff, #ffffff); border: 12px solid #1e293b; border-radius: 45px; box-shadow: 0 50px 100px -20px rgba(0,0,0,0.7); position: relative; overflow: hidden; display: flex; flex-direction: column; }
+        .scrollable-content { flex: 1; overflow-y: auto; display: flex; flex-direction: column; align-items: center; padding: 60px 20px 40px; scrollbar-width: none; }
+        .scrollable-content::-webkit-scrollbar { display: none; }
+        .avatar-frame { width: 120px; height: 120px; border-radius: 50%; border: 4px solid #3b82f6; margin-bottom: 20px; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.08); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; background: #000; flex-shrink: 0; }
+        .avatar-frame img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.5) translate(0%, 0%); }
+        .username { font-size: 1.7rem; font-weight: 700; margin-bottom: 10px; text-align: center; }
+        .tagline { opacity: 0.8; margin-bottom: 50px; font-size: 0.9rem; line-height: 1.5; max-width: 85%; text-align: center; }
+        .links-container { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; flex: 1; }
+        .link-btn { display: flex; align-items: center; justify-content: space-between; width: 92%; max-width: 420px; padding: 16px 24px; background: #ffffff; border: 1.5px solid #e5e7eb; border-radius: 999px; text-decoration: none; color: #111827; font-weight: 500; font-size: 0.8rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.08); }
+        .link-btn:hover { transform: translateY(-4px) scale(1.02); background: #fdfdfd; }
+        .icon-frame { width: 36px; height: 36px; border-radius: 50%; background: rgba(0,0,0,0.05); display: flex; align-items: center; justify-content: center; overflow: hidden; flex-shrink: 0; position: relative; background: #000; }
+        .icon-frame img { width: 100%; height: 100%; object-fit: cover; }
+        .link-btn span { flex: 1; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 12px; }
+        footer { margin-top: 60px; font-size: 0.7rem; opacity: 0.6; padding: 30px 0; border-top: 1px solid #e5e7eb; width: 90%; text-align: center; flex-shrink: 0; }
+        @media (max-width: 600px) { body { padding: 0; background: linear-gradient(145deg, #ffffff, #ffffff); } .device-wrapper { height: 100vh; max-height: none; border-radius: 0; border: none; box-shadow: none; } }
+    </style>
+</head>
+<body id="top">
+    <div class="device-wrapper">
+        <div class="scrollable-content">
+            <div class="avatar-frame"><img src="https://dl.dropboxusercontent.com/scl/fi/vt0ilzwp95y64bnsiotvb/ai-avatar-cth.png?rlkey=vo6kxlefiukq0e5visl1f8uey&st=hsff6ad6&dl=0"></div>
+            <h1 class="username"><a href="https://example.com" target="_blank" style="text-decoration: none; color: inherit;">@profil_kreatif</a></h1>
+            <p class="tagline">Membangun masa depan digital bersama.</p>
+            <div class="links-container">
+                <a href="https://example.com/portfolio" class="link-btn" target="_blank">
+                    <div class="icon-frame"><img src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png" style="transform: scale(1.5) translate(0%, 0%);"></div>
+                    <span>Portfolio</span>
+                    <div style="opacity:0.2; font-weight: normal;">⋮</div>
+                </a><a href="https://www.instagram.com/profil_kreatif" class="link-btn" target="_blank">
+                    <div class="icon-frame"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" style="transform: scale(1.5) translate(0%, 0%);"></div>
+                    <span>Instagram</span>
+                    <div style="opacity:0.2; font-weight: normal;">⋮</div>
+                </a>
+            </div>
+            <footer>Halaman Pengenalan 2026© Disusun oleh <a href="https://example.com" target="_blank" style="color: #3b82f6; text-decoration: none; font-weight: bold;">@profil_kreatif</a></footer>
+        </div>
+    </div>
+    <script id="linkgen-state-data" type="application/json">{"lang":"ms","username":"@profil_kreatif","tagline":"Membangun masa depan digital bersama.","personalWeb":"https://example.com","avatar":"https://dl.dropboxusercontent.com/scl/fi/vt0ilzwp95y64bnsiotvb/ai-avatar-cth.png?rlkey=vo6kxlefiukq0e5visl1f8uey&st=hsff6ad6&dl=0","avatarZoom":150,"avatarPosX":0,"avatarPosY":0,"themeKey":"pure-white","footerText":"Halaman Pengenalan {year}© Disusun oleh {user}","customTheme":{"bg1":"#ffffff","bg2":"#ffffff","text":"#111827","btn":"#ffffff","border":"#e5e7eb","accent":"#3b82f6","isLight":true},"links":[{"id":1,"title":"Portfolio","url":"https://example.com/portfolio","icon":"https://cdn-icons-png.flaticon.com/512/1006/1006363.png","iconZoom":150,"iconPosX":0,"iconPosY":0,"target":true},{"id":2,"title":"Instagram","url":"https://www.instagram.com/profil_kreatif","icon":"https://cdn-icons-png.flaticon.com/512/174/174855.png","iconZoom":150,"iconPosX":0,"iconPosY":0,"target":true}]}</script>
+</body>
+</html>
